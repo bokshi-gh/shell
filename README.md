@@ -1,6 +1,6 @@
 # Shell
 
-A tiny shell written in C.
+A tiny shell.
 
 > [!NOTE]
 > Shell is compatible only with Unix-like operating systems.
